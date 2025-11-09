@@ -1,0 +1,8 @@
+flask
+pandas
+matplotlib
+requests
+numpy
+scikit-learn
+statsmodels
+joblib
